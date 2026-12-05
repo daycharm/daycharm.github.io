@@ -1,0 +1,975 @@
+{
+  "id": "lizard",
+  "states": {
+    "idle": [
+      {
+        "image": "baby_lizard_idle",
+        "position": [
+          100,
+          88
+        ],
+        "layer": 0,
+        "durationMs": 1000,
+        "items": {
+          "handkerchief": {
+            "image": "handkerchief",
+            "position": [
+              67,
+              111
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "ribbon": {
+            "image": "ribbon",
+            "position": [
+              100,
+              28
+            ],
+            "layer": 45,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "umbrella": {
+            "image": "umbrella",
+            "position": [
+              136,
+              120
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              113
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 35,
+            "clip": [
+              80,
+              78,
+              40,
+              26
+            ],
+            "parts": [
+              {
+                "image": "umbrella",
+                "position": [
+                  136,
+                  120
+                ],
+                "layer": 31,
+                "anchor": [
+                  100,
+                  113
+                ],
+                "scale": [
+                  1,
+                  1
+                ],
+                "rotation": 35,
+                "clip": [
+                  80,
+                  104,
+                  40,
+                  18
+                ]
+              }
+            ]
+          },
+          "raincoat": {
+            "image": "raincoat_cape_09",
+            "position": [
+              100,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "parasol": {
+            "image": "parasol",
+            "position": [
+              136,
+              120
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              113
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 35,
+            "clip": [
+              80,
+              78,
+              40,
+              26
+            ],
+            "parts": [
+              {
+                "image": "parasol",
+                "position": [
+                  136,
+                  120
+                ],
+                "layer": 31,
+                "anchor": [
+                  100,
+                  113
+                ],
+                "scale": [
+                  1,
+                  1
+                ],
+                "rotation": 35,
+                "clip": [
+                  80,
+                  104,
+                  40,
+                  18
+                ]
+              }
+            ]
+          },
+          "sunglasses": {
+            "image": "sunglasses_round_small",
+            "position": [
+              95,
+              107
+            ],
+            "layer": 44,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "blanket": {
+            "image": "blanket_wrap_13",
+            "position": [
+              100,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "wool_hat": {
+            "image": "wool_hat_round_small",
+            "position": [
+              95,
+              100
+            ],
+            "layer": 40,
+            "anchor": [
+              100,
+              96
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "moon_pillow": {
+            "image": "moon_pillow",
+            "position": [
+              150,
+              124
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "bell": {
+            "image": "bell",
+            "position": [
+              150,
+              110
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "leaf_nest": {
+            "image": "leaf_nest",
+            "position": [
+              100,
+              130
+            ],
+            "layer": 8,
+            "parts": [
+              {
+                "image": "leaf_nest",
+                "anchor": [
+                  100,
+                  100
+                ],
+                "scale": [
+                  1.4411764705882353,
+                  1.0
+                ],
+                "rotation": 0,
+                "clip": [
+                  66,
+                  89,
+                  68,
+                  8
+                ],
+                "position": [
+                  100,
+                  130
+                ],
+                "layer": -10
+              }
+            ],
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1.4411764705882353,
+              1.0
+            ],
+            "rotation": 0,
+            "clip": [
+              66,
+              97,
+              68,
+              14
+            ]
+          },
+          "straw_nest": {
+            "image": "straw_nest",
+            "position": [
+              100,
+              130
+            ],
+            "layer": 8,
+            "parts": [
+              {
+                "image": "straw_nest",
+                "anchor": [
+                  100,
+                  100
+                ],
+                "scale": [
+                  1.4411764705882353,
+                  1.0
+                ],
+                "rotation": 0,
+                "clip": [
+                  66,
+                  89,
+                  68,
+                  8
+                ],
+                "position": [
+                  100,
+                  130
+                ],
+                "layer": -10
+              }
+            ],
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1.4411764705882353,
+              1.0
+            ],
+            "rotation": 0,
+            "clip": [
+              66,
+              97,
+              68,
+              14
+            ]
+          },
+          "bug_badge": {
+            "image": "bug_badge",
+            "position": [
+              72,
+              119
+            ],
+            "layer": 20,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "leaf_pin": {
+            "image": "leaf_pin",
+            "position": [
+              126,
+              43
+            ],
+            "layer": 46,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "hot_water_bottle": {
+            "image": "hot_water_bottle",
+            "position": [
+              48,
+              117
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "scarf": {
+            "image": "scarf_wrap_13",
+            "position": [
+              100,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              98,
+              100
+            ],
+            "scale": [
+              0.85,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "boots": {
+            "image": "boots_pair_small",
+            "position": [
+              95,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "swim_ring": {
+            "image": "swim_ring_oval_compact_front",
+            "position": [
+              93,
+              90
+            ],
+            "layer": 8,
+            "parts": [
+              {
+                "image": "swim_ring_oval_compact_back",
+                "position": [
+                  93,
+                  90
+                ],
+                "layer": -10,
+                "anchor": [
+                  100,
+                  100
+                ],
+                "scale": [
+                  1.05,
+                  1.0
+                ],
+                "rotation": 0.0
+              }
+            ],
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1.05,
+              1.0
+            ],
+            "rotation": 0.0
+          }
+        },
+        "face": {
+          "image": "face_calm",
+          "position": [
+            95,
+            78
+          ],
+          "layer": 5
+        }
+      }
+    ],
+    "greeting": [
+      {
+        "image": "baby_lizard_greeting",
+        "position": [
+          100,
+          88
+        ],
+        "layer": 0,
+        "durationMs": 1000,
+        "items": {
+          "handkerchief": {
+            "image": "handkerchief",
+            "position": [
+              48,
+              111
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "ribbon": {
+            "image": "ribbon",
+            "position": [
+              100,
+              28
+            ],
+            "layer": 45,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "umbrella": {
+            "image": "umbrella",
+            "position": [
+              136,
+              120
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              113
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 35,
+            "clip": [
+              80,
+              78,
+              40,
+              26
+            ],
+            "parts": [
+              {
+                "image": "umbrella",
+                "position": [
+                  136,
+                  120
+                ],
+                "layer": 31,
+                "anchor": [
+                  100,
+                  113
+                ],
+                "scale": [
+                  1,
+                  1
+                ],
+                "rotation": 35,
+                "clip": [
+                  80,
+                  104,
+                  40,
+                  18
+                ]
+              }
+            ]
+          },
+          "raincoat": {
+            "image": "raincoat_cape_10",
+            "position": [
+              100,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0,
+            "parts": [
+              {
+                "image": "baby_lizard_greeting",
+                "position": [
+                  100,
+                  88
+                ],
+                "clip": [
+                  47,
+                  98,
+                  33,
+                  33
+                ],
+                "layer": 6
+              }
+            ]
+          },
+          "parasol": {
+            "image": "parasol",
+            "position": [
+              136,
+              120
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              113
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 35,
+            "clip": [
+              80,
+              78,
+              40,
+              26
+            ],
+            "parts": [
+              {
+                "image": "parasol",
+                "position": [
+                  136,
+                  120
+                ],
+                "layer": 31,
+                "anchor": [
+                  100,
+                  113
+                ],
+                "scale": [
+                  1,
+                  1
+                ],
+                "rotation": 35,
+                "clip": [
+                  80,
+                  104,
+                  40,
+                  18
+                ]
+              }
+            ]
+          },
+          "sunglasses": {
+            "image": "sunglasses_round_small",
+            "position": [
+              95,
+              107
+            ],
+            "layer": 44,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "blanket": {
+            "image": "blanket_wrap_14",
+            "position": [
+              100,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0,
+            "parts": [
+              {
+                "image": "baby_lizard_greeting",
+                "position": [
+                  100,
+                  88
+                ],
+                "clip": [
+                  47,
+                  98,
+                  33,
+                  33
+                ],
+                "layer": 6
+              }
+            ]
+          },
+          "wool_hat": {
+            "image": "wool_hat_round_small",
+            "position": [
+              95,
+              100
+            ],
+            "layer": 40,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "moon_pillow": {
+            "image": "moon_pillow",
+            "position": [
+              150,
+              124
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "bell": {
+            "image": "bell",
+            "position": [
+              150,
+              110
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "leaf_nest": {
+            "image": "leaf_nest",
+            "position": [
+              100,
+              130
+            ],
+            "layer": 8,
+            "parts": [
+              {
+                "image": "leaf_nest",
+                "anchor": [
+                  100,
+                  100
+                ],
+                "scale": [
+                  1.4705882352941178,
+                  1.0
+                ],
+                "rotation": 0,
+                "clip": [
+                  66,
+                  89,
+                  68,
+                  8
+                ],
+                "position": [
+                  100,
+                  130
+                ],
+                "layer": -10
+              }
+            ],
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1.4705882352941178,
+              1.0
+            ],
+            "rotation": 0,
+            "clip": [
+              66,
+              97,
+              68,
+              14
+            ]
+          },
+          "straw_nest": {
+            "image": "straw_nest",
+            "position": [
+              100,
+              130
+            ],
+            "layer": 8,
+            "parts": [
+              {
+                "image": "straw_nest",
+                "anchor": [
+                  100,
+                  100
+                ],
+                "scale": [
+                  1.4705882352941178,
+                  1.0
+                ],
+                "rotation": 0,
+                "clip": [
+                  66,
+                  89,
+                  68,
+                  8
+                ],
+                "position": [
+                  100,
+                  130
+                ],
+                "layer": -10
+              }
+            ],
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1.4705882352941178,
+              1.0
+            ],
+            "rotation": 0,
+            "clip": [
+              66,
+              97,
+              68,
+              14
+            ]
+          },
+          "bug_badge": {
+            "image": "bug_badge",
+            "position": [
+              72,
+              119
+            ],
+            "layer": 20,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "leaf_pin": {
+            "image": "leaf_pin",
+            "position": [
+              126,
+              43
+            ],
+            "layer": 46,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "hot_water_bottle": {
+            "image": "hot_water_bottle",
+            "position": [
+              48,
+              117
+            ],
+            "layer": 30,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "scarf": {
+            "image": "scarf_wrap_14",
+            "position": [
+              100,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0,
+            "parts": [
+              {
+                "image": "baby_lizard_greeting",
+                "position": [
+                  100,
+                  88
+                ],
+                "clip": [
+                  47,
+                  98,
+                  33,
+                  33
+                ],
+                "layer": 6
+              }
+            ]
+          },
+          "boots": {
+            "image": "boots_pair_small",
+            "position": [
+              95,
+              100
+            ],
+            "layer": 4,
+            "anchor": [
+              100,
+              100
+            ],
+            "scale": [
+              1,
+              1
+            ],
+            "rotation": 0
+          },
+          "swim_ring": {
+            "image": "swim_ring_oval_compact_front",
+            "position": [
+              105,
+              112
+            ],
+            "layer": 8,
+            "parts": [
+              {
+                "image": "swim_ring_oval_compact_back",
+                "position": [
+                  105,
+                  112
+                ],
+                "layer": -10
+              }
+            ]
+          }
+        },
+        "face": {
+          "image": "face_happy",
+          "position": [
+            95,
+            78
+          ],
+          "layer": 5
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1225 @@
+{
+  "version": 1,
+  "frames": [
+    {
+      "id": "egg_1_0",
+      "image": "eggs/egg-01-0.png",
+      "mask": "eggs/egg-01-0.mask.png"
+    },
+    {
+      "id": "egg_1_1",
+      "image": "eggs/egg-01-1.png",
+      "mask": "eggs/egg-01-1.mask.png"
+    },
+    {
+      "id": "egg_1_2",
+      "image": "eggs/egg-01-2.png",
+      "mask": "eggs/egg-01-2.mask.png"
+    },
+    {
+      "id": "egg_2_0",
+      "image": "eggs/egg-02-0.png",
+      "mask": "eggs/egg-02-0.mask.png"
+    },
+    {
+      "id": "egg_2_1",
+      "image": "eggs/egg-02-1.png",
+      "mask": "eggs/egg-02-1.mask.png"
+    },
+    {
+      "id": "egg_2_2",
+      "image": "eggs/egg-02-2.png",
+      "mask": "eggs/egg-02-2.mask.png"
+    },
+    {
+      "id": "egg_3_0",
+      "image": "eggs/egg-03-0.png",
+      "mask": "eggs/egg-03-0.mask.png"
+    },
+    {
+      "id": "egg_3_1",
+      "image": "eggs/egg-03-1.png",
+      "mask": "eggs/egg-03-1.mask.png"
+    },
+    {
+      "id": "egg_3_2",
+      "image": "eggs/egg-03-2.png",
+      "mask": "eggs/egg-03-2.mask.png"
+    },
+    {
+      "id": "egg_4_0",
+      "image": "eggs/egg-04-0.png",
+      "mask": "eggs/egg-04-0.mask.png"
+    },
+    {
+      "id": "egg_4_1",
+      "image": "eggs/egg-04-1.png",
+      "mask": "eggs/egg-04-1.mask.png"
+    },
+    {
+      "id": "egg_4_2",
+      "image": "eggs/egg-04-2.png",
+      "mask": "eggs/egg-04-2.mask.png"
+    },
+    {
+      "id": "egg_5_0",
+      "image": "eggs/egg-05-0.png",
+      "mask": "eggs/egg-05-0.mask.png"
+    },
+    {
+      "id": "egg_5_1",
+      "image": "eggs/egg-05-1.png",
+      "mask": "eggs/egg-05-1.mask.png"
+    },
+    {
+      "id": "egg_5_2",
+      "image": "eggs/egg-05-2.png",
+      "mask": "eggs/egg-05-2.mask.png"
+    },
+    {
+      "id": "egg_6_0",
+      "image": "eggs/egg-06-0.png",
+      "mask": "eggs/egg-06-0.mask.png"
+    },
+    {
+      "id": "egg_6_1",
+      "image": "eggs/egg-06-1.png",
+      "mask": "eggs/egg-06-1.mask.png"
+    },
+    {
+      "id": "egg_6_2",
+      "image": "eggs/egg-06-2.png",
+      "mask": "eggs/egg-06-2.mask.png"
+    },
+    {
+      "id": "egg_7_0",
+      "image": "eggs/egg-07-0.png",
+      "mask": "eggs/egg-07-0.mask.png"
+    },
+    {
+      "id": "egg_7_1",
+      "image": "eggs/egg-07-1.png",
+      "mask": "eggs/egg-07-1.mask.png"
+    },
+    {
+      "id": "egg_7_2",
+      "image": "eggs/egg-07-2.png",
+      "mask": "eggs/egg-07-2.mask.png"
+    },
+    {
+      "id": "egg_8_0",
+      "image": "eggs/egg-08-0.png",
+      "mask": "eggs/egg-08-0.mask.png"
+    },
+    {
+      "id": "egg_8_1",
+      "image": "eggs/egg-08-1.png",
+      "mask": "eggs/egg-08-1.mask.png"
+    },
+    {
+      "id": "egg_8_2",
+      "image": "eggs/egg-08-2.png",
+      "mask": "eggs/egg-08-2.mask.png"
+    },
+    {
+      "id": "event_1",
+      "image": "events/dust.png",
+      "mask": "events/dust.mask.png"
+    },
+    {
+      "id": "event_2",
+      "image": "events/rain.png",
+      "mask": "events/rain.mask.png"
+    },
+    {
+      "id": "event_3",
+      "image": "events/sun.png",
+      "mask": "events/sun.mask.png"
+    },
+    {
+      "id": "event_4",
+      "image": "events/breeze.png",
+      "mask": "events/breeze.mask.png"
+    },
+    {
+      "id": "event_5",
+      "image": "events/dream.png",
+      "mask": "events/dream.mask.png"
+    },
+    {
+      "id": "event_6",
+      "image": "events/nest.png",
+      "mask": "events/nest.mask.png"
+    },
+    {
+      "id": "event_7",
+      "image": "events/bugs.png",
+      "mask": "events/bugs.mask.png"
+    },
+    {
+      "id": "event_8",
+      "image": "events/frost.png",
+      "mask": "events/frost.mask.png"
+    },
+    {
+      "id": "event_9",
+      "image": "events/flood.png",
+      "mask": "events/flood.mask.png"
+    },
+    {
+      "id": "handkerchief",
+      "image": "items/handkerchief.png",
+      "mask": "items/handkerchief.mask.png"
+    },
+    {
+      "id": "ribbon",
+      "image": "items/ribbon.png",
+      "mask": "items/ribbon.mask.png"
+    },
+    {
+      "id": "umbrella",
+      "image": "items/umbrella.png",
+      "mask": "items/umbrella.mask.png"
+    },
+    {
+      "id": "raincoat",
+      "image": "items/raincoat.png",
+      "mask": "items/raincoat.mask.png"
+    },
+    {
+      "id": "parasol",
+      "image": "items/parasol.png",
+      "mask": "items/parasol.mask.png"
+    },
+    {
+      "id": "sunglasses",
+      "image": "items/sunglasses.png",
+      "mask": "items/sunglasses.mask.png"
+    },
+    {
+      "id": "blanket",
+      "image": "items/blanket.png",
+      "mask": "items/blanket.mask.png"
+    },
+    {
+      "id": "wool_hat",
+      "image": "items/wool_hat.png",
+      "mask": "items/wool_hat.mask.png"
+    },
+    {
+      "id": "moon_pillow",
+      "image": "items/moon_pillow.png",
+      "mask": "items/moon_pillow.mask.png"
+    },
+    {
+      "id": "bell",
+      "image": "items/bell.png",
+      "mask": "items/bell.mask.png"
+    },
+    {
+      "id": "leaf_nest",
+      "image": "items/leaf_nest.png",
+      "mask": "items/leaf_nest.mask.png"
+    },
+    {
+      "id": "straw_nest",
+      "image": "items/straw_nest.png",
+      "mask": "items/straw_nest.mask.png"
+    },
+    {
+      "id": "bug_badge",
+      "image": "items/bug_badge.png",
+      "mask": "items/bug_badge.mask.png"
+    },
+    {
+      "id": "leaf_pin",
+      "image": "items/leaf_pin.png",
+      "mask": "items/leaf_pin.mask.png"
+    },
+    {
+      "id": "hot_water_bottle",
+      "image": "items/hot_water_bottle.png",
+      "mask": "items/hot_water_bottle.mask.png"
+    },
+    {
+      "id": "scarf",
+      "image": "items/scarf.png",
+      "mask": "items/scarf.mask.png"
+    },
+    {
+      "id": "boots",
+      "image": "items/boots.png",
+      "mask": "items/boots.mask.png"
+    },
+    {
+      "id": "swim_ring",
+      "image": "items/swim_ring.png",
+      "mask": "items/swim_ring.mask.png"
+    },
+    {
+      "id": "shell_1_0",
+      "image": "shells/egg-01-0.png",
+      "mask": "shells/egg-01-0.mask.png"
+    },
+    {
+      "id": "shell_1_1",
+      "image": "shells/egg-01-1.png",
+      "mask": "shells/egg-01-1.mask.png"
+    },
+    {
+      "id": "shell_1_2",
+      "image": "shells/egg-01-2.png",
+      "mask": "shells/egg-01-2.mask.png"
+    },
+    {
+      "id": "shell_2_0",
+      "image": "shells/egg-02-0.png",
+      "mask": "shells/egg-02-0.mask.png"
+    },
+    {
+      "id": "shell_2_1",
+      "image": "shells/egg-02-1.png",
+      "mask": "shells/egg-02-1.mask.png"
+    },
+    {
+      "id": "shell_2_2",
+      "image": "shells/egg-02-2.png",
+      "mask": "shells/egg-02-2.mask.png"
+    },
+    {
+      "id": "shell_3_0",
+      "image": "shells/egg-03-0.png",
+      "mask": "shells/egg-03-0.mask.png"
+    },
+    {
+      "id": "shell_3_1",
+      "image": "shells/egg-03-1.png",
+      "mask": "shells/egg-03-1.mask.png"
+    },
+    {
+      "id": "shell_3_2",
+      "image": "shells/egg-03-2.png",
+      "mask": "shells/egg-03-2.mask.png"
+    },
+    {
+      "id": "shell_4_0",
+      "image": "shells/egg-04-0.png",
+      "mask": "shells/egg-04-0.mask.png"
+    },
+    {
+      "id": "shell_4_1",
+      "image": "shells/egg-04-1.png",
+      "mask": "shells/egg-04-1.mask.png"
+    },
+    {
+      "id": "shell_4_2",
+      "image": "shells/egg-04-2.png",
+      "mask": "shells/egg-04-2.mask.png"
+    },
+    {
+      "id": "shell_5_0",
+      "image": "shells/egg-05-0.png",
+      "mask": "shells/egg-05-0.mask.png"
+    },
+    {
+      "id": "shell_5_1",
+      "image": "shells/egg-05-1.png",
+      "mask": "shells/egg-05-1.mask.png"
+    },
+    {
+      "id": "shell_5_2",
+      "image": "shells/egg-05-2.png",
+      "mask": "shells/egg-05-2.mask.png"
+    },
+    {
+      "id": "shell_6_0",
+      "image": "shells/egg-06-0.png",
+      "mask": "shells/egg-06-0.mask.png"
+    },
+    {
+      "id": "shell_6_1",
+      "image": "shells/egg-06-1.png",
+      "mask": "shells/egg-06-1.mask.png"
+    },
+    {
+      "id": "shell_6_2",
+      "image": "shells/egg-06-2.png",
+      "mask": "shells/egg-06-2.mask.png"
+    },
+    {
+      "id": "shell_7_0",
+      "image": "shells/egg-07-0.png",
+      "mask": "shells/egg-07-0.mask.png"
+    },
+    {
+      "id": "shell_7_1",
+      "image": "shells/egg-07-1.png",
+      "mask": "shells/egg-07-1.mask.png"
+    },
+    {
+      "id": "shell_7_2",
+      "image": "shells/egg-07-2.png",
+      "mask": "shells/egg-07-2.mask.png"
+    },
+    {
+      "id": "shell_8_0",
+      "image": "shells/egg-08-0.png",
+      "mask": "shells/egg-08-0.mask.png"
+    },
+    {
+      "id": "shell_8_1",
+      "image": "shells/egg-08-1.png",
+      "mask": "shells/egg-08-1.mask.png"
+    },
+    {
+      "id": "shell_8_2",
+      "image": "shells/egg-08-2.png",
+      "mask": "shells/egg-08-2.mask.png"
+    },
+    {
+      "id": "face_calm",
+      "image": "faces/calm.png",
+      "mask": "faces/calm.mask.png"
+    },
+    {
+      "id": "face_sleepy",
+      "image": "faces/sleepy.png",
+      "mask": "faces/sleepy.mask.png"
+    },
+    {
+      "id": "face_happy",
+      "image": "faces/happy.png",
+      "mask": "faces/happy.mask.png"
+    },
+    {
+      "id": "face_excited",
+      "image": "faces/excited.png",
+      "mask": "faces/excited.mask.png"
+    },
+    {
+      "id": "face_scared",
+      "image": "faces/scared.png",
+      "mask": "faces/scared.mask.png"
+    },
+    {
+      "id": "face_annoyed",
+      "image": "faces/annoyed.png",
+      "mask": "faces/annoyed.mask.png"
+    },
+    {
+      "id": "face_hot",
+      "image": "faces/hot.png",
+      "mask": "faces/hot.mask.png"
+    },
+    {
+      "id": "face_cold",
+      "image": "faces/cold.png",
+      "mask": "faces/cold.mask.png"
+    },
+    {
+      "id": "face_sad",
+      "image": "faces/sad.png",
+      "mask": "faces/sad.mask.png"
+    },
+    {
+      "id": "face_panic",
+      "image": "faces/panic.png",
+      "mask": "faces/panic.mask.png"
+    },
+    {
+      "id": "shell_growth_1_0",
+      "image": "shells/growth-01-0.png",
+      "mask": "shells/growth-01-0.mask.png"
+    },
+    {
+      "id": "shell_growth_1_1",
+      "image": "shells/growth-01-1.png",
+      "mask": "shells/growth-01-1.mask.png"
+    },
+    {
+      "id": "shell_growth_1_2",
+      "image": "shells/growth-01-2.png",
+      "mask": "shells/growth-01-2.mask.png"
+    },
+    {
+      "id": "shell_growth_1_3",
+      "image": "shells/growth-01-3.png",
+      "mask": "shells/growth-01-3.mask.png"
+    },
+    {
+      "id": "shell_growth_2_0",
+      "image": "shells/growth-02-0.png",
+      "mask": "shells/growth-02-0.mask.png"
+    },
+    {
+      "id": "shell_growth_2_1",
+      "image": "shells/growth-02-1.png",
+      "mask": "shells/growth-02-1.mask.png"
+    },
+    {
+      "id": "shell_growth_2_2",
+      "image": "shells/growth-02-2.png",
+      "mask": "shells/growth-02-2.mask.png"
+    },
+    {
+      "id": "shell_growth_2_3",
+      "image": "shells/growth-02-3.png",
+      "mask": "shells/growth-02-3.mask.png"
+    },
+    {
+      "id": "shell_growth_3_0",
+      "image": "shells/growth-03-0.png",
+      "mask": "shells/growth-03-0.mask.png"
+    },
+    {
+      "id": "shell_growth_3_1",
+      "image": "shells/growth-03-1.png",
+      "mask": "shells/growth-03-1.mask.png"
+    },
+    {
+      "id": "shell_growth_3_2",
+      "image": "shells/growth-03-2.png",
+      "mask": "shells/growth-03-2.mask.png"
+    },
+    {
+      "id": "shell_growth_3_3",
+      "image": "shells/growth-03-3.png",
+      "mask": "shells/growth-03-3.mask.png"
+    },
+    {
+      "id": "shell_growth_4_0",
+      "image": "shells/growth-04-0.png",
+      "mask": "shells/growth-04-0.mask.png"
+    },
+    {
+      "id": "shell_growth_4_1",
+      "image": "shells/growth-04-1.png",
+      "mask": "shells/growth-04-1.mask.png"
+    },
+    {
+      "id": "shell_growth_4_2",
+      "image": "shells/growth-04-2.png",
+      "mask": "shells/growth-04-2.mask.png"
+    },
+    {
+      "id": "shell_growth_4_3",
+      "image": "shells/growth-04-3.png",
+      "mask": "shells/growth-04-3.mask.png"
+    },
+    {
+      "id": "shell_growth_5_0",
+      "image": "shells/growth-05-0.png",
+      "mask": "shells/growth-05-0.mask.png"
+    },
+    {
+      "id": "shell_growth_5_1",
+      "image": "shells/growth-05-1.png",
+      "mask": "shells/growth-05-1.mask.png"
+    },
+    {
+      "id": "shell_growth_5_2",
+      "image": "shells/growth-05-2.png",
+      "mask": "shells/growth-05-2.mask.png"
+    },
+    {
+      "id": "shell_growth_5_3",
+      "image": "shells/growth-05-3.png",
+      "mask": "shells/growth-05-3.mask.png"
+    },
+    {
+      "id": "shell_growth_6_0",
+      "image": "shells/growth-06-0.png",
+      "mask": "shells/growth-06-0.mask.png"
+    },
+    {
+      "id": "shell_growth_6_1",
+      "image": "shells/growth-06-1.png",
+      "mask": "shells/growth-06-1.mask.png"
+    },
+    {
+      "id": "shell_growth_6_2",
+      "image": "shells/growth-06-2.png",
+      "mask": "shells/growth-06-2.mask.png"
+    },
+    {
+      "id": "shell_growth_6_3",
+      "image": "shells/growth-06-3.png",
+      "mask": "shells/growth-06-3.mask.png"
+    },
+    {
+      "id": "shell_growth_7_0",
+      "image": "shells/growth-07-0.png",
+      "mask": "shells/growth-07-0.mask.png"
+    },
+    {
+      "id": "shell_growth_7_1",
+      "image": "shells/growth-07-1.png",
+      "mask": "shells/growth-07-1.mask.png"
+    },
+    {
+      "id": "shell_growth_7_2",
+      "image": "shells/growth-07-2.png",
+      "mask": "shells/growth-07-2.mask.png"
+    },
+    {
+      "id": "shell_growth_7_3",
+      "image": "shells/growth-07-3.png",
+      "mask": "shells/growth-07-3.mask.png"
+    },
+    {
+      "id": "shell_growth_8_0",
+      "image": "shells/growth-08-0.png",
+      "mask": "shells/growth-08-0.mask.png"
+    },
+    {
+      "id": "shell_growth_8_1",
+      "image": "shells/growth-08-1.png",
+      "mask": "shells/growth-08-1.mask.png"
+    },
+    {
+      "id": "shell_growth_8_2",
+      "image": "shells/growth-08-2.png",
+      "mask": "shells/growth-08-2.mask.png"
+    },
+    {
+      "id": "shell_growth_8_3",
+      "image": "shells/growth-08-3.png",
+      "mask": "shells/growth-08-3.mask.png"
+    },
+    {
+      "id": "baby_chick_idle",
+      "image": "animals/baby-chick-idle.png",
+      "mask": "animals/baby-chick-idle.mask.png"
+    },
+    {
+      "id": "baby_chick_greeting",
+      "image": "animals/baby-chick-greeting.png",
+      "mask": "animals/baby-chick-greeting.mask.png"
+    },
+    {
+      "id": "baby_duck_idle",
+      "image": "animals/baby-duck-idle.png",
+      "mask": "animals/baby-duck-idle.mask.png"
+    },
+    {
+      "id": "baby_duck_greeting",
+      "image": "animals/baby-duck-greeting.png",
+      "mask": "animals/baby-duck-greeting.mask.png"
+    },
+    {
+      "id": "baby_penguin_idle",
+      "image": "animals/baby-penguin-idle.png",
+      "mask": "animals/baby-penguin-idle.mask.png"
+    },
+    {
+      "id": "baby_penguin_greeting",
+      "image": "animals/baby-penguin-greeting.png",
+      "mask": "animals/baby-penguin-greeting.mask.png"
+    },
+    {
+      "id": "baby_turtle_idle",
+      "image": "animals/baby-turtle-idle.png",
+      "mask": "animals/baby-turtle-idle.mask.png"
+    },
+    {
+      "id": "baby_turtle_greeting",
+      "image": "animals/baby-turtle-greeting.png",
+      "mask": "animals/baby-turtle-greeting.mask.png"
+    },
+    {
+      "id": "baby_lizard_idle",
+      "image": "animals/baby-lizard-idle.png",
+      "mask": "animals/baby-lizard-idle.mask.png"
+    },
+    {
+      "id": "baby_lizard_greeting",
+      "image": "animals/baby-lizard-greeting.png",
+      "mask": "animals/baby-lizard-greeting.mask.png"
+    },
+    {
+      "id": "baby_owl_idle",
+      "image": "animals/baby-owl-idle.png",
+      "mask": "animals/baby-owl-idle.mask.png"
+    },
+    {
+      "id": "baby_owl_greeting",
+      "image": "animals/baby-owl-greeting.png",
+      "mask": "animals/baby-owl-greeting.mask.png"
+    },
+    {
+      "id": "baby_dragon_idle",
+      "image": "animals/baby-dragon-idle.png",
+      "mask": "animals/baby-dragon-idle.mask.png"
+    },
+    {
+      "id": "baby_dragon_greeting",
+      "image": "animals/baby-dragon-greeting.png",
+      "mask": "animals/baby-dragon-greeting.mask.png"
+    },
+    {
+      "id": "baby_cloud_idle",
+      "image": "animals/baby-cloud-idle.png",
+      "mask": "animals/baby-cloud-idle.mask.png"
+    },
+    {
+      "id": "baby_cloud_greeting",
+      "image": "animals/baby-cloud-greeting.png",
+      "mask": "animals/baby-cloud-greeting.mask.png"
+    },
+    {
+      "id": "eyes_calm",
+      "image": "faces/eyes-calm.png",
+      "mask": "faces/eyes-calm.mask.png"
+    },
+    {
+      "id": "eyes_sleepy",
+      "image": "faces/eyes-sleepy.png",
+      "mask": "faces/eyes-sleepy.mask.png"
+    },
+    {
+      "id": "eyes_happy",
+      "image": "faces/eyes-happy.png",
+      "mask": "faces/eyes-happy.mask.png"
+    },
+    {
+      "id": "eyes_excited",
+      "image": "faces/eyes-excited.png",
+      "mask": "faces/eyes-excited.mask.png"
+    },
+    {
+      "id": "eyes_scared",
+      "image": "faces/eyes-scared.png",
+      "mask": "faces/eyes-scared.mask.png"
+    },
+    {
+      "id": "eyes_annoyed",
+      "image": "faces/eyes-annoyed.png",
+      "mask": "faces/eyes-annoyed.mask.png"
+    },
+    {
+      "id": "eyes_hot",
+      "image": "faces/eyes-hot.png",
+      "mask": "faces/eyes-hot.mask.png"
+    },
+    {
+      "id": "eyes_cold",
+      "image": "faces/eyes-cold.png",
+      "mask": "faces/eyes-cold.mask.png"
+    },
+    {
+      "id": "eyes_sad",
+      "image": "faces/eyes-sad.png",
+      "mask": "faces/eyes-sad.mask.png"
+    },
+    {
+      "id": "eyes_panic",
+      "image": "faces/eyes-panic.png",
+      "mask": "faces/eyes-panic.mask.png"
+    },
+    {
+      "id": "raincoat_poncho_study_01",
+      "image": "items/raincoat_poncho_study_01.png",
+      "mask": "items/raincoat_poncho_study_01.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_01",
+      "image": "items/scarf_wrap_study_01.png",
+      "mask": "items/scarf_wrap_study_01.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_02",
+      "image": "items/scarf_wrap_study_02.png",
+      "mask": "items/scarf_wrap_study_02.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_03",
+      "image": "items/scarf_wrap_study_03.png",
+      "mask": "items/scarf_wrap_study_03.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_04",
+      "image": "items/scarf_wrap_study_04.png",
+      "mask": "items/scarf_wrap_study_04.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_05",
+      "image": "items/scarf_wrap_study_05.png",
+      "mask": "items/scarf_wrap_study_05.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_06",
+      "image": "items/scarf_wrap_study_06.png",
+      "mask": "items/scarf_wrap_study_06.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_07",
+      "image": "items/scarf_wrap_study_07.png",
+      "mask": "items/scarf_wrap_study_07.mask.png"
+    },
+    {
+      "id": "scarf_wrap_study_08",
+      "image": "items/scarf_wrap_study_08.png",
+      "mask": "items/scarf_wrap_study_08.mask.png"
+    },
+    {
+      "id": "raincoat_poncho_01",
+      "image": "items/raincoat_poncho_01.png",
+      "mask": "items/raincoat_poncho_01.mask.png"
+    },
+    {
+      "id": "blanket_wrap_01",
+      "image": "items/blanket_wrap_01.png",
+      "mask": "items/blanket_wrap_01.mask.png"
+    },
+    {
+      "id": "wool_hat_dome_01",
+      "image": "items/wool_hat_dome_01.png",
+      "mask": "items/wool_hat_dome_01.mask.png"
+    },
+    {
+      "id": "sunglasses_round_01",
+      "image": "items/sunglasses_round_01.png",
+      "mask": "items/sunglasses_round_01.mask.png"
+    },
+    {
+      "id": "boots_cover_01",
+      "image": "items/boots_cover_01.png",
+      "mask": "items/boots_cover_01.mask.png"
+    },
+    {
+      "id": "scarf_wrap_01",
+      "image": "items/scarf_wrap_01.png",
+      "mask": "items/scarf_wrap_01.mask.png"
+    },
+    {
+      "id": "raincoat_poncho_02",
+      "image": "items/raincoat_poncho_02.png",
+      "mask": "items/raincoat_poncho_02.mask.png"
+    },
+    {
+      "id": "blanket_wrap_02",
+      "image": "items/blanket_wrap_02.png",
+      "mask": "items/blanket_wrap_02.mask.png"
+    },
+    {
+      "id": "wool_hat_dome_02",
+      "image": "items/wool_hat_dome_02.png",
+      "mask": "items/wool_hat_dome_02.mask.png"
+    },
+    {
+      "id": "sunglasses_round_02",
+      "image": "items/sunglasses_round_02.png",
+      "mask": "items/sunglasses_round_02.mask.png"
+    },
+    {
+      "id": "boots_cover_02",
+      "image": "items/boots_cover_02.png",
+      "mask": "items/boots_cover_02.mask.png"
+    },
+    {
+      "id": "scarf_wrap_02",
+      "image": "items/scarf_wrap_02.png",
+      "mask": "items/scarf_wrap_02.mask.png"
+    },
+    {
+      "id": "raincoat_poncho_03",
+      "image": "items/raincoat_poncho_03.png",
+      "mask": "items/raincoat_poncho_03.mask.png"
+    },
+    {
+      "id": "blanket_wrap_03",
+      "image": "items/blanket_wrap_03.png",
+      "mask": "items/blanket_wrap_03.mask.png"
+    },
+    {
+      "id": "wool_hat_dome_03",
+      "image": "items/wool_hat_dome_03.png",
+      "mask": "items/wool_hat_dome_03.mask.png"
+    },
+    {
+      "id": "sunglasses_round_03",
+      "image": "items/sunglasses_round_03.png",
+      "mask": "items/sunglasses_round_03.mask.png"
+    },
+    {
+      "id": "boots_cover_03",
+      "image": "items/boots_cover_03.png",
+      "mask": "items/boots_cover_03.mask.png"
+    },
+    {
+      "id": "scarf_wrap_03",
+      "image": "items/scarf_wrap_03.png",
+      "mask": "items/scarf_wrap_03.mask.png"
+    },
+    {
+      "id": "raincoat_poncho_04",
+      "image": "items/raincoat_poncho_04.png",
+      "mask": "items/raincoat_poncho_04.mask.png"
+    },
+    {
+      "id": "blanket_wrap_04",
+      "image": "items/blanket_wrap_04.png",
+      "mask": "items/blanket_wrap_04.mask.png"
+    },
+    {
+      "id": "wool_hat_dome_04",
+      "image": "items/wool_hat_dome_04.png",
+      "mask": "items/wool_hat_dome_04.mask.png"
+    },
+    {
+      "id": "sunglasses_round_04",
+      "image": "items/sunglasses_round_04.png",
+      "mask": "items/sunglasses_round_04.mask.png"
+    },
+    {
+      "id": "boots_cover_04",
+      "image": "items/boots_cover_04.png",
+      "mask": "items/boots_cover_04.mask.png"
+    },
+    {
+      "id": "scarf_wrap_04",
+      "image": "items/scarf_wrap_04.png",
+      "mask": "items/scarf_wrap_04.mask.png"
+    },
+    {
+      "id": "raincoat_cape_01",
+      "image": "items/raincoat_cape_01.png",
+      "mask": "items/raincoat_cape_01.mask.png"
+    },
+    {
+      "id": "blanket_wrap_05",
+      "image": "items/blanket_wrap_05.png",
+      "mask": "items/blanket_wrap_05.mask.png"
+    },
+    {
+      "id": "scarf_wrap_05",
+      "image": "items/scarf_wrap_05.png",
+      "mask": "items/scarf_wrap_05.mask.png"
+    },
+    {
+      "id": "raincoat_cape_02",
+      "image": "items/raincoat_cape_02.png",
+      "mask": "items/raincoat_cape_02.mask.png"
+    },
+    {
+      "id": "blanket_wrap_06",
+      "image": "items/blanket_wrap_06.png",
+      "mask": "items/blanket_wrap_06.mask.png"
+    },
+    {
+      "id": "scarf_wrap_06",
+      "image": "items/scarf_wrap_06.png",
+      "mask": "items/scarf_wrap_06.mask.png"
+    },
+    {
+      "id": "raincoat_cape_03",
+      "image": "items/raincoat_cape_03.png",
+      "mask": "items/raincoat_cape_03.mask.png"
+    },
+    {
+      "id": "blanket_wrap_07",
+      "image": "items/blanket_wrap_07.png",
+      "mask": "items/blanket_wrap_07.mask.png"
+    },
+    {
+      "id": "scarf_wrap_07",
+      "image": "items/scarf_wrap_07.png",
+      "mask": "items/scarf_wrap_07.mask.png"
+    },
+    {
+      "id": "raincoat_cape_04",
+      "image": "items/raincoat_cape_04.png",
+      "mask": "items/raincoat_cape_04.mask.png"
+    },
+    {
+      "id": "blanket_wrap_08",
+      "image": "items/blanket_wrap_08.png",
+      "mask": "items/blanket_wrap_08.mask.png"
+    },
+    {
+      "id": "scarf_wrap_08",
+      "image": "items/scarf_wrap_08.png",
+      "mask": "items/scarf_wrap_08.mask.png"
+    },
+    {
+      "id": "raincoat_cape_05",
+      "image": "items/raincoat_cape_05.png",
+      "mask": "items/raincoat_cape_05.mask.png"
+    },
+    {
+      "id": "blanket_wrap_09",
+      "image": "items/blanket_wrap_09.png",
+      "mask": "items/blanket_wrap_09.mask.png"
+    },
+    {
+      "id": "scarf_wrap_09",
+      "image": "items/scarf_wrap_09.png",
+      "mask": "items/scarf_wrap_09.mask.png"
+    },
+    {
+      "id": "raincoat_cape_06",
+      "image": "items/raincoat_cape_06.png",
+      "mask": "items/raincoat_cape_06.mask.png"
+    },
+    {
+      "id": "blanket_wrap_10",
+      "image": "items/blanket_wrap_10.png",
+      "mask": "items/blanket_wrap_10.mask.png"
+    },
+    {
+      "id": "scarf_wrap_10",
+      "image": "items/scarf_wrap_10.png",
+      "mask": "items/scarf_wrap_10.mask.png"
+    },
+    {
+      "id": "raincoat_cape_07",
+      "image": "items/raincoat_cape_07.png",
+      "mask": "items/raincoat_cape_07.mask.png"
+    },
+    {
+      "id": "blanket_wrap_11",
+      "image": "items/blanket_wrap_11.png",
+      "mask": "items/blanket_wrap_11.mask.png"
+    },
+    {
+      "id": "scarf_wrap_11",
+      "image": "items/scarf_wrap_11.png",
+      "mask": "items/scarf_wrap_11.mask.png"
+    },
+    {
+      "id": "raincoat_cape_08",
+      "image": "items/raincoat_cape_08.png",
+      "mask": "items/raincoat_cape_08.mask.png"
+    },
+    {
+      "id": "blanket_wrap_12",
+      "image": "items/blanket_wrap_12.png",
+      "mask": "items/blanket_wrap_12.mask.png"
+    },
+    {
+      "id": "scarf_wrap_12",
+      "image": "items/scarf_wrap_12.png",
+      "mask": "items/scarf_wrap_12.mask.png"
+    },
+    {
+      "id": "raincoat_cape_09",
+      "image": "items/raincoat_cape_09.png",
+      "mask": "items/raincoat_cape_09.mask.png"
+    },
+    {
+      "id": "blanket_wrap_13",
+      "image": "items/blanket_wrap_13.png",
+      "mask": "items/blanket_wrap_13.mask.png"
+    },
+    {
+      "id": "scarf_wrap_13",
+      "image": "items/scarf_wrap_13.png",
+      "mask": "items/scarf_wrap_13.mask.png"
+    },
+    {
+      "id": "raincoat_cape_10",
+      "image": "items/raincoat_cape_10.png",
+      "mask": "items/raincoat_cape_10.mask.png"
+    },
+    {
+      "id": "blanket_wrap_14",
+      "image": "items/blanket_wrap_14.png",
+      "mask": "items/blanket_wrap_14.mask.png"
+    },
+    {
+      "id": "scarf_wrap_14",
+      "image": "items/scarf_wrap_14.png",
+      "mask": "items/scarf_wrap_14.mask.png"
+    },
+    {
+      "id": "raincoat_cape_11",
+      "image": "items/raincoat_cape_11.png",
+      "mask": "items/raincoat_cape_11.mask.png"
+    },
+    {
+      "id": "blanket_wrap_15",
+      "image": "items/blanket_wrap_15.png",
+      "mask": "items/blanket_wrap_15.mask.png"
+    },
+    {
+      "id": "wool_hat_tilt_01",
+      "image": "items/wool_hat_tilt_01.png",
+      "mask": "items/wool_hat_tilt_01.mask.png"
+    },
+    {
+      "id": "sunglasses_tilt_01",
+      "image": "items/sunglasses_tilt_01.png",
+      "mask": "items/sunglasses_tilt_01.mask.png"
+    },
+    {
+      "id": "scarf_wrap_15",
+      "image": "items/scarf_wrap_15.png",
+      "mask": "items/scarf_wrap_15.mask.png"
+    },
+    {
+      "id": "raincoat_cape_12",
+      "image": "items/raincoat_cape_12.png",
+      "mask": "items/raincoat_cape_12.mask.png"
+    },
+    {
+      "id": "blanket_wrap_16",
+      "image": "items/blanket_wrap_16.png",
+      "mask": "items/blanket_wrap_16.mask.png"
+    },
+    {
+      "id": "wool_hat_tilt_02",
+      "image": "items/wool_hat_tilt_02.png",
+      "mask": "items/wool_hat_tilt_02.mask.png"
+    },
+    {
+      "id": "sunglasses_tilt_02",
+      "image": "items/sunglasses_tilt_02.png",
+      "mask": "items/sunglasses_tilt_02.mask.png"
+    },
+    {
+      "id": "scarf_wrap_16",
+      "image": "items/scarf_wrap_16.png",
+      "mask": "items/scarf_wrap_16.mask.png"
+    },
+    {
+      "id": "raincoat_cape_13",
+      "image": "items/raincoat_cape_13.png",
+      "mask": "items/raincoat_cape_13.mask.png"
+    },
+    {
+      "id": "blanket_wrap_17",
+      "image": "items/blanket_wrap_17.png",
+      "mask": "items/blanket_wrap_17.mask.png"
+    },
+    {
+      "id": "scarf_wrap_17",
+      "image": "items/scarf_wrap_17.png",
+      "mask": "items/scarf_wrap_17.mask.png"
+    },
+    {
+      "id": "raincoat_cape_14",
+      "image": "items/raincoat_cape_14.png",
+      "mask": "items/raincoat_cape_14.mask.png"
+    },
+    {
+      "id": "blanket_wrap_18",
+      "image": "items/blanket_wrap_18.png",
+      "mask": "items/blanket_wrap_18.mask.png"
+    },
+    {
+      "id": "scarf_wrap_18",
+      "image": "items/scarf_wrap_18.png",
+      "mask": "items/scarf_wrap_18.mask.png"
+    },
+    {
+      "id": "raincoat_cape_15",
+      "image": "items/raincoat_cape_15.png",
+      "mask": "items/raincoat_cape_15.mask.png"
+    },
+    {
+      "id": "blanket_wrap_19",
+      "image": "items/blanket_wrap_19.png",
+      "mask": "items/blanket_wrap_19.mask.png"
+    },
+    {
+      "id": "wool_hat_wide_01",
+      "image": "items/wool_hat_wide_01.png",
+      "mask": "items/wool_hat_wide_01.mask.png"
+    },
+    {
+      "id": "sunglasses_wide_01",
+      "image": "items/sunglasses_wide_01.png",
+      "mask": "items/sunglasses_wide_01.mask.png"
+    },
+    {
+      "id": "scarf_wrap_19",
+      "image": "items/scarf_wrap_19.png",
+      "mask": "items/scarf_wrap_19.mask.png"
+    },
+    {
+      "id": "raincoat_cape_16",
+      "image": "items/raincoat_cape_16.png",
+      "mask": "items/raincoat_cape_16.mask.png"
+    },
+    {
+      "id": "blanket_wrap_20",
+      "image": "items/blanket_wrap_20.png",
+      "mask": "items/blanket_wrap_20.mask.png"
+    },
+    {
+      "id": "wool_hat_wide_02",
+      "image": "items/wool_hat_wide_02.png",
+      "mask": "items/wool_hat_wide_02.mask.png"
+    },
+    {
+      "id": "sunglasses_wide_02",
+      "image": "items/sunglasses_wide_02.png",
+      "mask": "items/sunglasses_wide_02.mask.png"
+    },
+    {
+      "id": "scarf_wrap_20",
+      "image": "items/scarf_wrap_20.png",
+      "mask": "items/scarf_wrap_20.mask.png"
+    },
+    {
+      "id": "wool_hat_round_large",
+      "image": "items/wool_hat_round_large.png",
+      "mask": "items/wool_hat_round_large.mask.png"
+    },
+    {
+      "id": "wool_hat_round_small",
+      "image": "items/wool_hat_round_small.png",
+      "mask": "items/wool_hat_round_small.mask.png"
+    },
+    {
+      "id": "sunglasses_round_large",
+      "image": "items/sunglasses_round_large.png",
+      "mask": "items/sunglasses_round_large.mask.png"
+    },
+    {
+      "id": "sunglasses_round_small",
+      "image": "items/sunglasses_round_small.png",
+      "mask": "items/sunglasses_round_small.mask.png"
+    },
+    {
+      "id": "boots_pair_small",
+      "image": "items/boots_pair_small.png",
+      "mask": "items/boots_pair_small.mask.png"
+    },
+    {
+      "id": "boots_pair_wide",
+      "image": "items/boots_pair_wide.png",
+      "mask": "items/boots_pair_wide.mask.png"
+    },
+    {
+      "id": "boots_pair_front",
+      "image": "items/boots_pair_front.png",
+      "mask": "items/boots_pair_front.mask.png"
+    },
+    {
+      "id": "boots_cover_wide",
+      "image": "items/boots_cover_wide.png",
+      "mask": "items/boots_cover_wide.mask.png"
+    },
+    {
+      "id": "swim_ring_oval_compact_back",
+      "image": "items/swim_ring_oval_compact_back.png",
+      "mask": "items/swim_ring_oval_compact_back.mask.png"
+    },
+    {
+      "id": "swim_ring_oval_compact_front",
+      "image": "items/swim_ring_oval_compact_front.png",
+      "mask": "items/swim_ring_oval_compact_front.mask.png"
+    },
+    {
+      "id": "swim_ring_oval_wide_back",
+      "image": "items/swim_ring_oval_wide_back.png",
+      "mask": "items/swim_ring_oval_wide_back.mask.png"
+    },
+    {
+      "id": "swim_ring_oval_wide_front",
+      "image": "items/swim_ring_oval_wide_front.png",
+      "mask": "items/swim_ring_oval_wide_front.mask.png"
+    }
+  ]
+}

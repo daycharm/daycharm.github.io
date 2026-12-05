@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "name": "Daycharm",
+  "board": "CoreInk K048",
+  "chip": "ESP32",
+  "version": "0.5.0",
+  "build": 7,
+  "protocol": 2,
+  "releaseNotes": {
+    "ko": "더 큰 모드 데이터(최대 800 KiB)를 지원해요.\n설치 전에 저장 공간을 확인해 기존 모드를 안전하게 유지해요.",
+    "en": "Supports larger mode packages, up to 800 KiB.\nChecks available storage before installation to preserve the current mode.",
+    "zh-Hans": "支持更大的模式数据包，最大800 KiB。\n安装前检查可用空间，保留当前使用的模式。"
+  },
+  "revision": "6885c4ed6bece04dc7fa6121a82e0aebaa49726e",
+  "release": "7-6885c4ed6bec-ac8167368bd1",
+  "builtAt": "2026-12-05T11:54:50.409960+00:00",
+  "flash": {
+    "mode": "dio",
+    "frequency": "40m",
+    "size": "4MB"
+  },
+  "parts": [
+    {
+      "path": "releases/7-6885c4ed6bec-ac8167368bd1/bootloader.bin",
+      "offset": 4096,
+      "size": 17536,
+      "sha256": "3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8"
+    },
+    {
+      "path": "releases/7-6885c4ed6bec-ac8167368bd1/partitions.bin",
+      "offset": 32768,
+      "size": 3072,
+      "sha256": "e00390398b06bb3ebd28dadb6c65cacc14afc15d67d44ecf37d1b8799eb2487d"
+    },
+    {
+      "path": "releases/7-6885c4ed6bec-ac8167368bd1/boot_app0.bin",
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "path": "releases/7-6885c4ed6bec-ac8167368bd1/firmware.bin",
+      "offset": 65536,
+      "size": 2031616,
+      "sha256": "1e22960c8261491dd4657f12f46104ce666c27b17487ebe290db1a224a2596cd"
+    }
+  ]
+}

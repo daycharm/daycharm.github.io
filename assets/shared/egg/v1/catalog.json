@@ -1,0 +1,1408 @@
+{
+  "version": 1,
+  "deviceScale": 0.75,
+  "species": [
+    {
+      "id": "chick",
+      "number": 1,
+      "names": {
+        "ko": "병아리",
+        "en": "Chick",
+        "zh-Hans": "小鸡"
+      }
+    },
+    {
+      "id": "duck",
+      "number": 2,
+      "names": {
+        "ko": "오리",
+        "en": "Duck",
+        "zh-Hans": "小鸭"
+      }
+    },
+    {
+      "id": "penguin",
+      "number": 3,
+      "names": {
+        "ko": "펭귄",
+        "en": "Penguin",
+        "zh-Hans": "企鹅"
+      }
+    },
+    {
+      "id": "turtle",
+      "number": 4,
+      "names": {
+        "ko": "거북이",
+        "en": "Turtle",
+        "zh-Hans": "乌龟"
+      }
+    },
+    {
+      "id": "lizard",
+      "number": 5,
+      "names": {
+        "ko": "도마뱀",
+        "en": "Lizard",
+        "zh-Hans": "蜥蜴"
+      }
+    },
+    {
+      "id": "owl",
+      "number": 6,
+      "names": {
+        "ko": "부엉이",
+        "en": "Owl",
+        "zh-Hans": "猫头鹰"
+      }
+    },
+    {
+      "id": "dragon",
+      "number": 7,
+      "names": {
+        "ko": "아기 용",
+        "en": "Little dragon",
+        "zh-Hans": "小龙"
+      }
+    },
+    {
+      "id": "cloud",
+      "number": 8,
+      "names": {
+        "ko": "구름",
+        "en": "Cloud",
+        "zh-Hans": "云朵"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "dust",
+      "number": 1,
+      "critical": false,
+      "deadlineHours": 24,
+      "titles": {
+        "ko": "먼지가 쌓였어요",
+        "en": "Dust has settled",
+        "zh-Hans": "落满了灰尘"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "천으로 닦기",
+            "en": "Use a cloth",
+            "zh-Hans": "用布擦拭"
+          },
+          "item": "handkerchief",
+          "trait": "calm"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "솔로 털기",
+            "en": "Use a brush",
+            "zh-Hans": "用刷子清理"
+          },
+          "item": "ribbon",
+          "trait": "lively"
+        }
+      ],
+      "face": "annoyed",
+      "personality": {
+        "missed": [
+          0,
+          0,
+          6,
+          0,
+          0,
+          2
+        ],
+        "choices": [
+          [
+            [
+              6,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              4,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              6,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              4,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rain",
+      "number": 2,
+      "critical": false,
+      "deadlineHours": 24,
+      "titles": {
+        "ko": "비가 내려요",
+        "en": "It is raining",
+        "zh-Hans": "下雨了"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "우산 씌우기",
+            "en": "Open an umbrella",
+            "zh-Hans": "撑开雨伞"
+          },
+          "item": "umbrella",
+          "trait": "thoughtful"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "우비 입히기",
+            "en": "Put on a raincoat",
+            "zh-Hans": "穿上雨衣"
+          },
+          "item": "raincoat",
+          "trait": "adaptable"
+        }
+      ],
+      "face": "sad",
+      "personality": {
+        "missed": [
+          0,
+          0,
+          6,
+          2,
+          0,
+          0
+        ],
+        "choices": [
+          [
+            [
+              2,
+              0,
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              2,
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sun",
+      "number": 3,
+      "critical": false,
+      "deadlineHours": 24,
+      "titles": {
+        "ko": "햇빛이 눈부셔요",
+        "en": "The sun is bright",
+        "zh-Hans": "阳光很刺眼"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "파라솔 세우기",
+            "en": "Set up a parasol",
+            "zh-Hans": "撑起遮阳伞"
+          },
+          "item": "parasol",
+          "trait": "calm"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "그늘과 선글라스",
+            "en": "Shade and sunglasses",
+            "zh-Hans": "阴凉处和墨镜"
+          },
+          "item": "sunglasses",
+          "trait": "curious"
+        }
+      ],
+      "face": "hot",
+      "personality": {
+        "missed": [
+          2,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        "choices": [
+          [
+            [
+              6,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              6,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "breeze",
+      "number": 4,
+      "critical": false,
+      "deadlineHours": 24,
+      "titles": {
+        "ko": "바람이 쌀쌀해요",
+        "en": "A chilly breeze",
+        "zh-Hans": "风有些冷"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "담요 덮기",
+            "en": "Wrap in a blanket",
+            "zh-Hans": "盖上毯子"
+          },
+          "item": "blanket",
+          "trait": "calm"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "털모자 씌우기",
+            "en": "Put on a woolly hat",
+            "zh-Hans": "戴上毛线帽"
+          },
+          "item": "wool_hat",
+          "trait": "thoughtful"
+        }
+      ],
+      "face": "cold",
+      "personality": {
+        "missed": [
+          2,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        "choices": [
+          [
+            [
+              6,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              6,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              0,
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dream",
+      "number": 5,
+      "critical": false,
+      "deadlineHours": 24,
+      "titles": {
+        "ko": "알이 뒤척여요",
+        "en": "A restless dream",
+        "zh-Hans": "蛋在不安地动"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "조용히 달래기",
+            "en": "Soothe quietly",
+            "zh-Hans": "轻声安抚"
+          },
+          "item": "moon_pillow",
+          "trait": "calm"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "작은 종 울리기",
+            "en": "Ring a little bell",
+            "zh-Hans": "摇响小铃铛"
+          },
+          "item": "bell",
+          "trait": "lively"
+        }
+      ],
+      "face": "scared",
+      "personality": {
+        "missed": [
+          0,
+          0,
+          6,
+          0,
+          0,
+          2
+        ],
+        "choices": [
+          [
+            [
+              6,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              4,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              6,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              4,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nest",
+      "number": 6,
+      "critical": false,
+      "deadlineHours": 24,
+      "titles": {
+        "ko": "둥지가 흐트러졌어요",
+        "en": "The nest is messy",
+        "zh-Hans": "巢散乱了"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "나뭇잎으로 고치기",
+            "en": "Add soft leaves",
+            "zh-Hans": "铺上柔软的树叶"
+          },
+          "item": "leaf_nest",
+          "trait": "curious"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "짚으로 고치기",
+            "en": "Add soft straw",
+            "zh-Hans": "铺上柔软的稻草"
+          },
+          "item": "straw_nest",
+          "trait": "thoughtful"
+        }
+      ],
+      "face": "annoyed",
+      "personality": {
+        "missed": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          6
+        ],
+        "choices": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              5,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              2,
+              0,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bugs",
+      "number": 7,
+      "critical": true,
+      "deadlineHours": 48,
+      "titles": {
+        "ko": "벌레가 알을 갉아요",
+        "en": "Bugs are nibbling",
+        "zh-Hans": "虫子在咬蛋"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "뜰채로 잡기",
+            "en": "Catch with a net",
+            "zh-Hans": "用网捉虫"
+          },
+          "item": "bug_badge",
+          "trait": "thoughtful"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "솔로 떼어내기",
+            "en": "Brush them off",
+            "zh-Hans": "用刷子赶走"
+          },
+          "item": "leaf_pin",
+          "trait": "lively"
+        }
+      ],
+      "face": "scared",
+      "personality": {
+        "missed": [
+          0,
+          0,
+          4,
+          12,
+          0,
+          0
+        ],
+        "choices": [
+          [
+            [
+              0,
+              4,
+              0,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              8,
+              0,
+              4,
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              0,
+              12,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              10,
+              0,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              4,
+              0,
+              4,
+              0,
+              8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frost",
+      "number": 8,
+      "critical": true,
+      "deadlineHours": 48,
+      "titles": {
+        "ko": "둥지가 얼어붙어요",
+        "en": "The nest is freezing",
+        "zh-Hans": "巢正在结冰"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "온수주머니 놓기",
+            "en": "Add a hot-water bottle",
+            "zh-Hans": "放上热水袋"
+          },
+          "item": "hot_water_bottle",
+          "trait": "thoughtful"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "따뜻한 곳으로",
+            "en": "Move somewhere warm",
+            "zh-Hans": "移到温暖处"
+          },
+          "item": "scarf",
+          "trait": "adaptable"
+        }
+      ],
+      "face": "cold",
+      "personality": {
+        "missed": [
+          0,
+          0,
+          12,
+          4,
+          0,
+          0
+        ],
+        "choices": [
+          [
+            [
+              4,
+              0,
+              0,
+              12,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              4,
+              4,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              4,
+              0,
+              12
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              10
+            ],
+            [
+              4,
+              0,
+              0,
+              8,
+              0,
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "flood",
+      "number": 9,
+      "critical": true,
+      "deadlineHours": 48,
+      "titles": {
+        "ko": "둥지에 물이 차요",
+        "en": "The nest is flooding",
+        "zh-Hans": "巢正在进水"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "labels": {
+            "ko": "물길 내기",
+            "en": "Drain the water",
+            "zh-Hans": "疏通排水"
+          },
+          "item": "boots",
+          "trait": "thoughtful"
+        },
+        {
+          "id": "b",
+          "labels": {
+            "ko": "높은 둥지로",
+            "en": "Move the nest higher",
+            "zh-Hans": "把巢移到高处"
+          },
+          "item": "swim_ring",
+          "trait": "adaptable"
+        }
+      ],
+      "face": "panic",
+      "personality": {
+        "missed": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          12
+        ],
+        "choices": [
+          [
+            [
+              0,
+              4,
+              0,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              8,
+              0,
+              4,
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              4,
+              12
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              10
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              8,
+              4
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "handkerchief",
+      "slot": "hand",
+      "type": "placed",
+      "names": {
+        "ko": "손수건",
+        "en": "Cloth",
+        "zh-Hans": "手帕"
+      }
+    },
+    {
+      "id": "ribbon",
+      "slot": "ribbon",
+      "type": "attached",
+      "names": {
+        "ko": "리본",
+        "en": "Ribbon",
+        "zh-Hans": "蝴蝶结"
+      }
+    },
+    {
+      "id": "umbrella",
+      "slot": "hand",
+      "type": "placed",
+      "names": {
+        "ko": "우산",
+        "en": "Umbrella",
+        "zh-Hans": "雨伞"
+      }
+    },
+    {
+      "id": "raincoat",
+      "slot": "outerwear",
+      "type": "worn",
+      "names": {
+        "ko": "우비",
+        "en": "Raincoat",
+        "zh-Hans": "雨衣"
+      }
+    },
+    {
+      "id": "parasol",
+      "slot": "hand",
+      "type": "placed",
+      "names": {
+        "ko": "파라솔",
+        "en": "Parasol",
+        "zh-Hans": "遮阳伞"
+      }
+    },
+    {
+      "id": "sunglasses",
+      "slot": "eyewear",
+      "type": "worn",
+      "names": {
+        "ko": "선글라스",
+        "en": "Sunglasses",
+        "zh-Hans": "太阳镜"
+      }
+    },
+    {
+      "id": "blanket",
+      "slot": "outerwear",
+      "type": "worn",
+      "names": {
+        "ko": "담요",
+        "en": "Blanket",
+        "zh-Hans": "毛毯"
+      }
+    },
+    {
+      "id": "wool_hat",
+      "slot": "headwear",
+      "type": "worn",
+      "names": {
+        "ko": "털모자",
+        "en": "Wool hat",
+        "zh-Hans": "毛线帽"
+      }
+    },
+    {
+      "id": "moon_pillow",
+      "slot": "comfort",
+      "type": "placed",
+      "names": {
+        "ko": "달 베개",
+        "en": "Moon pillow",
+        "zh-Hans": "月亮枕"
+      }
+    },
+    {
+      "id": "bell",
+      "slot": "hand",
+      "type": "placed",
+      "names": {
+        "ko": "방울",
+        "en": "Bell",
+        "zh-Hans": "铃铛"
+      }
+    },
+    {
+      "id": "leaf_nest",
+      "slot": "nest",
+      "type": "container",
+      "names": {
+        "ko": "잎 둥지",
+        "en": "Leaf nest",
+        "zh-Hans": "树叶窝"
+      }
+    },
+    {
+      "id": "straw_nest",
+      "slot": "nest",
+      "type": "container",
+      "names": {
+        "ko": "짚 둥지",
+        "en": "Straw nest",
+        "zh-Hans": "稻草窝"
+      }
+    },
+    {
+      "id": "bug_badge",
+      "slot": "badge",
+      "type": "attached",
+      "names": {
+        "ko": "퇴치 배지",
+        "en": "Bug badge",
+        "zh-Hans": "驱虫徽章"
+      }
+    },
+    {
+      "id": "leaf_pin",
+      "slot": "pin",
+      "type": "attached",
+      "names": {
+        "ko": "잎 핀",
+        "en": "Leaf pin",
+        "zh-Hans": "叶子发夹"
+      }
+    },
+    {
+      "id": "hot_water_bottle",
+      "slot": "hand",
+      "type": "placed",
+      "names": {
+        "ko": "온수주머니",
+        "en": "Hot-water bag",
+        "zh-Hans": "热水袋"
+      }
+    },
+    {
+      "id": "scarf",
+      "slot": "neckwear",
+      "type": "worn",
+      "names": {
+        "ko": "목도리",
+        "en": "Scarf",
+        "zh-Hans": "围巾"
+      }
+    },
+    {
+      "id": "boots",
+      "slot": "feet",
+      "type": "worn",
+      "names": {
+        "ko": "장화",
+        "en": "Boots",
+        "zh-Hans": "雨靴"
+      }
+    },
+    {
+      "id": "swim_ring",
+      "slot": "waist",
+      "type": "container",
+      "names": {
+        "ko": "튜브",
+        "en": "Swim ring",
+        "zh-Hans": "游泳圈"
+      }
+    }
+  ],
+  "interface": {
+    "ko": [
+      "수수께끼의 알",
+      "알이 쉬고 있어요",
+      "안에서 두드려요",
+      "MID: 살짝 두드리기",
+      "태어났어요!",
+      "차갑게 식은 알",
+      "남은 시간",
+      "서둘러 돌봐주세요",
+      "UP/DOWN 선택 · MID 실행",
+      "새 알을 받을까요?",
+      "UP 취소 · MID 시작",
+      "MID 새 알 / DOWN 보관함",
+      "성장",
+      "빠른 육성",
+      "차분한",
+      "활발한",
+      "조금 늦게 자라요",
+      "다음 변화까지",
+      "시간",
+      "초",
+      "UP: 아이템 보관함",
+      "보관함 닫기",
+      "착용 중 · MID 벗기",
+      "보관 중 · MID 입기",
+      "아직 아이템이 없어요",
+      "DOWN: 아이템 보관함",
+      "느긋한",
+      "신중한",
+      "호기심 많은",
+      "적응력 좋은"
+    ],
+    "en": [
+      "Mystery Egg",
+      "Resting in the nest",
+      "A little knock inside",
+      "MID: tap gently",
+      "Just hatched!",
+      "The egg went cold",
+      "Time left",
+      "Please help soon",
+      "UP/DOWN choose · MID care",
+      "Start a new egg?",
+      "UP cancel · MID start",
+      "MID egg / DOWN items",
+      "Growth",
+      "Fast growth",
+      "Calm",
+      "Lively",
+      "Growing a little slower",
+      "Next change in",
+      "hours",
+      "seconds",
+      "UP: wardrobe",
+      "Close wardrobe",
+      "Worn - MID: take off",
+      "Stored - MID: wear",
+      "No items yet",
+      "DOWN: wardrobe",
+      "Easygoing",
+      "Thoughtful",
+      "Curious",
+      "Adaptable"
+    ],
+    "zh-Hans": [
+      "神秘的蛋",
+      "蛋正在休息",
+      "里面传来敲击声",
+      "MID：轻轻敲一下",
+      "孵化了！",
+      "蛋变冷了",
+      "剩余时间",
+      "请尽快照顾",
+      "UP/DOWN 选择 · MID 确认",
+      "领取一个新蛋？",
+      "UP 取消 · MID 开始",
+      "MID新蛋 DOWN收纳",
+      "成长",
+      "快速培育",
+      "沉稳的",
+      "活泼的",
+      "成长稍微慢了些",
+      "距离下次变化",
+      "小时",
+      "秒",
+      "UP: 物品收纳",
+      "关闭收纳",
+      "已穿戴 MID:脱下",
+      "已收纳 MID:穿上",
+      "还没有物品",
+      "DOWN: 物品收纳",
+      "悠闲的",
+      "谨慎的",
+      "好奇的",
+      "适应力强的"
+    ]
+  },
+  "layout": {
+    "event": [
+      181,
+      76
+    ]
+  },
+  "eggs": [
+    {
+      "id": "egg-01",
+      "number": 1,
+      "names": {
+        "ko": "알 01",
+        "en": "Egg 01",
+        "zh-Hans": "蛋 01"
+      }
+    },
+    {
+      "id": "egg-02",
+      "number": 2,
+      "names": {
+        "ko": "알 02",
+        "en": "Egg 02",
+        "zh-Hans": "蛋 02"
+      }
+    },
+    {
+      "id": "egg-03",
+      "number": 3,
+      "names": {
+        "ko": "알 03",
+        "en": "Egg 03",
+        "zh-Hans": "蛋 03"
+      }
+    },
+    {
+      "id": "egg-04",
+      "number": 4,
+      "names": {
+        "ko": "알 04",
+        "en": "Egg 04",
+        "zh-Hans": "蛋 04"
+      }
+    },
+    {
+      "id": "egg-05",
+      "number": 5,
+      "names": {
+        "ko": "알 05",
+        "en": "Egg 05",
+        "zh-Hans": "蛋 05"
+      }
+    },
+    {
+      "id": "egg-06",
+      "number": 6,
+      "names": {
+        "ko": "알 06",
+        "en": "Egg 06",
+        "zh-Hans": "蛋 06"
+      }
+    },
+    {
+      "id": "egg-07",
+      "number": 7,
+      "names": {
+        "ko": "알 07",
+        "en": "Egg 07",
+        "zh-Hans": "蛋 07"
+      }
+    },
+    {
+      "id": "egg-08",
+      "number": 8,
+      "names": {
+        "ko": "알 08",
+        "en": "Egg 08",
+        "zh-Hans": "蛋 08"
+      }
+    }
+  ],
+  "faces": [
+    {
+      "id": "calm",
+      "image": "face_calm",
+      "name": "평온",
+      "eyesImage": "eyes_calm"
+    },
+    {
+      "id": "sleepy",
+      "image": "face_sleepy",
+      "name": "졸림",
+      "eyesImage": "eyes_sleepy"
+    },
+    {
+      "id": "happy",
+      "image": "face_happy",
+      "name": "기쁨",
+      "eyesImage": "eyes_happy"
+    },
+    {
+      "id": "excited",
+      "image": "face_excited",
+      "name": "설렘",
+      "eyesImage": "eyes_excited"
+    },
+    {
+      "id": "scared",
+      "image": "face_scared",
+      "name": "무서움",
+      "eyesImage": "eyes_scared"
+    },
+    {
+      "id": "annoyed",
+      "image": "face_annoyed",
+      "name": "짜증",
+      "eyesImage": "eyes_annoyed"
+    },
+    {
+      "id": "hot",
+      "image": "face_hot",
+      "name": "더위",
+      "eyesImage": "eyes_hot"
+    },
+    {
+      "id": "cold",
+      "image": "face_cold",
+      "name": "추위",
+      "eyesImage": "eyes_cold"
+    },
+    {
+      "id": "sad",
+      "image": "face_sad",
+      "name": "시무룩",
+      "eyesImage": "eyes_sad"
+    },
+    {
+      "id": "panic",
+      "image": "face_panic",
+      "name": "다급함",
+      "eyesImage": "eyes_panic"
+    }
+  ],
+  "personality": {
+    "traits": [
+      "calm",
+      "lively",
+      "easygoing",
+      "thoughtful",
+      "curious",
+      "adaptable"
+    ],
+    "labels": [
+      15,
+      16,
+      27,
+      28,
+      29,
+      30
+    ],
+    "responseHours": [
+      2,
+      8
+    ],
+    "defaultResponseHours": 4,
+    "tieLabel": 30
+  }
+}
