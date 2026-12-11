@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" fill="none">
+  <title>CoreInk front view</title>
+  
+  <g id="device">
+    <ellipse cx="148" cy="319" rx="96" ry="5" fill="#E3E7DC" />
+
+    
+    <path fill-rule="evenodd" d="M66 28h164a18 18 0 0 1 18 18v244a18 18 0 0 1-18 18H66a18 18 0 0 1-18-18V46a18 18 0 0 1 18-18Z       M73 45a8 8 0 1 0-16 0 8 8 0 1 0 16 0Z       M239 45a8 8 0 1 0-16 0 8 8 0 1 0 16 0Z       M73 291a8 8 0 1 0-16 0 8 8 0 1 0 16 0Z       M239 291a8 8 0 1 0-16 0 8 8 0 1 0 16 0Z" fill="#FFFEFA" />
+    <path d="M66 28h164a18 18 0 0 1 18 18v244a18 18 0 0 1-18 18H66a18 18 0 0 1-18-18V46a18 18 0 0 1 18-18Z" stroke="#4C594F" stroke-width="1.8" />
+
+    
+    <path d="M90 28v8a4 4 0 0 0 4 4h108a4 4 0 0 0 4-4v-8" fill="#F1F3EC" stroke="#D6DCD1" stroke-width="1.5" />
+    <g id="mounting-holes" stroke="#D5DBD0" stroke-width="3">
+      <circle cx="65" cy="45" r="12" />
+      <circle cx="231" cy="45" r="12" />
+      <circle cx="65" cy="291" r="12" />
+      <circle cx="231" cy="291" r="12" />
+    </g>
+    <g stroke="#9AA596" stroke-width="1.2">
+      <circle cx="65" cy="45" r="8" />
+      <circle cx="231" cy="45" r="8" />
+      <circle cx="65" cy="291" r="8" />
+      <circle cx="231" cy="291" r="8" />
+    </g>
+    <path d="M247 111c-7 7-11 18-11 33s4 26 11 33" fill="#E6EAE1" />
+    <rect x="243" y="132" width="5" height="25" rx="2.5" fill="#747F73" />
+    <path d="M244 139h3m-3 5h3m-3 5h3" stroke="#CDD5C7" stroke-width="1" />
+    <rect x="244" y="262" width="6" height="18" rx="2.5" fill="#9AA695" stroke="#697863" stroke-width="1" />
+
+    
+    <rect x="72" y="79" width="152" height="152" rx="4" fill="#DCE1D5" stroke="#CAD1C3" stroke-width="1.5" />
+    <path d="M75 228V82h146" stroke="#A9B3A3" stroke-width="2" stroke-linejoin="round" />
+    <rect id="screen" x="75" y="82" width="146" height="146" rx="1.5" fill="#F3F4EA" stroke="#8D9987" stroke-width="1" />
+
+  </g>
+
+  <g id="screen-art">
+    <path d="M83 91h17m4 0h7" stroke="#9DA895" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="204" y="88" width="9" height="5" rx="1" stroke="#87947D" stroke-width="1.1" />
+    <path d="M215 89.5v2" stroke="#87947D" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M76 99h144" stroke="#D6DDCD" />
+    <path d="m148 126 6 18 18 6-18 6-6 18-6-18-18-6 18-6Z" fill="#E2E9DA" stroke="#316452" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="m187 121 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#316452" />
+    <path d="m112 187 1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z" fill="#A7B9A7" />
+  </g>
+
+  <g id="button-labels" stroke="#316452" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 20h-22l-42 14m4-6-4 6 7 1" />
+    <path d="M269 271h-17m5-5-5 5 5 5" />
+    
+    <g aria-label="EXT" transform="translate(280 10) scale(1.05)">
+      <path d="M9 0H0v15h9M0 7.5h7M14 0l10 15m0-15L14 15M29 0h13m-6.5 0v15" />
+    </g>
+    <g aria-label="PWR" transform="translate(279 263)">
+      <path d="M0 15V0h5a4 4 0 0 1 0 8H0M13 0l3 15 4-10 4 10 3-15M33 15V0h5a4 4 0 0 1 0 8h-5m5 0 5 7" />
+    </g>
+  </g>
+</svg>

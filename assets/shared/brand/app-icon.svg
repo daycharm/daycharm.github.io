@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" fill="none"><rect width="108" height="108" fill="#F7F5ED" /><g transform="translate(11 11) scale(1.34375)"><g transform="translate(5 29) matrix(.8 -.45 .42 .56 0 0)">
+    <rect width="36" height="55" rx="5.5" fill="#87AA94" />
+  </g>
+  <g transform="translate(5 24.5) matrix(.8 -.45 .42 .56 0 0)">
+    <rect width="36" height="55" rx="5.5" fill="#24594F" />
+    <rect x="7.8" y="10.25" width="20.4" height="25.5" rx="2" fill="#F7F5ED" />
+  </g>
+  
+  <path d="m38.2 52.4 6.8-3.825q.5-.28.5.3v.75q0 .5-.5.78l-6.8 3.825q-.5.28-.5-.3v-.75q0-.5.5-.78Z" fill="#153F36" />
+</g></svg>

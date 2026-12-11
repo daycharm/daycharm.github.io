@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "Daycharm",
+  "board": "CoreInk K048",
+  "chip": "ESP32",
+  "version": "0.7.8",
+  "build": 17,
+  "protocol": 2,
+  "releaseNotes": {
+    "ko": "뱀 키우기는 새 게임을 수동 조작 없이 자동으로 진행하면 완주해요. 게임마다 다른 순환 경로로 이동해요.",
+    "en": "Snake completes new games played entirely on automatic movement, with a different cycle generated for each game.",
+    "ja": "ヘビ育成は、新しいゲームを手動操作せず自動で進めるとクリアできます。ゲームごとに異なる巡回ルートを生成します。",
+    "zh-Hans": "养蛇模式的新游戏在全程无手动操作时可自动通关，每局生成不同的循环路线。"
+  },
+  "revision": "a1514cadf1414fb6bc641d11a505a6292be4c94c",
+  "release": "17-a1514cadf141-89424bbb3c90",
+  "builtAt": "2026-12-11T11:21:53.806874+00:00",
+  "flash": {
+    "mode": "dio",
+    "frequency": "40m",
+    "size": "4MB"
+  },
+  "parts": [
+    {
+      "path": "releases/17-a1514cadf141-89424bbb3c90/bootloader.bin",
+      "offset": 4096,
+      "size": 26240,
+      "sha256": "9f1b111d7a785669f0ea93d0aacf6055b64164799ff1651b63ec9fc7423d1452"
+    },
+    {
+      "path": "releases/17-a1514cadf141-89424bbb3c90/partitions.bin",
+      "offset": 32768,
+      "size": 3072,
+      "sha256": "e00390398b06bb3ebd28dadb6c65cacc14afc15d67d44ecf37d1b8799eb2487d"
+    },
+    {
+      "path": "releases/17-a1514cadf141-89424bbb3c90/ota_data_initial.bin",
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+      "path": "releases/17-a1514cadf141-89424bbb3c90/firmware.bin",
+      "offset": 65536,
+      "size": 2031616,
+      "sha256": "b38ff94881095d7b1a6f3922c728784332766371dea2388d34eb29e61b565a2f"
+    }
+  ],
+  "notices": {
+    "path": "releases/17-a1514cadf141-89424bbb3c90/THIRD_PARTY_NOTICES.txt",
+    "size": 214653,
+    "sha256": "fa39c645ee121ba7ef398de1efd3bddee5c0bc8e875909bda73e1e53498338cb"
+  }
+}
